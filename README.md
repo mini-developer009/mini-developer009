@@ -47,3 +47,18 @@
 - **Email:** [contact@mini-developer.site](mailto:contact@mini-developer.site) · [minideveloper009@gmail.com](mailto:minideveloper009@gmail.com)
 - **Phone / WhatsApp:** [+880 1776-078091](https://wa.me/8801776078091)
 - **Location:** Kewa Purba Khanda, Sreepur, Gazipur 1740, Bangladesh (Serving Clients Worldwide)
+
+
+---
+
+### Free Interactive Business & Engineering Calculators
+
+Try our 100% free, zero-signup interactive tools built by **Mini Developer**:
+
+| Tool | What It Calculates | Live Link |
+| :--- | :--- | :--- |
+| **Custom Software & SaaS Cost Estimator** | Instant budget range (USD & BDT), timeline, stack & 3-stage milestone plan | [Launch Estimator](https://mini-developer.site/tools/software-cost-estimator) |
+| **POS Subscription vs. Custom ERP ROI** | 36-month SaaS POS vs. owned Laravel + React ERP savings & break-even month | [Calculate 3-Year ROI](https://mini-developer.site/tools/pos-vs-custom-erp-roi) |
+| **Bangladesh E-Commerce Profit & COD Calculator** | True net profit after COGS, Steadfast/Pathao charges, 1% COD, Meta CPA & RTO loss | [Calculate Net Profit](https://mini-developer.site/tools/bd-ecommerce-profit-calculator) |
+
+Explore all free tools: **[mini-developer.site/tools](https://mini-developer.site/tools)**
